@@ -148,7 +148,3 @@ Participants were informed the study was for academic purposes, that participati
 - **Not a diagnostic tool.** This is a prototype for exploring interpretable, fairness-aware clinical decision support. It is not validated for and must not be used for real patient care.
 - **Explanations are coefficient-based**, not a model-agnostic method like SHAP or LIME — they reflect the linear model's own weights, which is appropriate for logistic regression specifically but wouldn't generalize to a more complex model.
 - **Fairness metrics rely on small subgroups**, particularly for the minority-class female group. Treat disparities (or the absence of them) as directional signals to investigate further, not final conclusions.
-
-## License
-
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
